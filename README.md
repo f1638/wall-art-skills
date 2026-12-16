@@ -1,15 +1,15 @@
 # 装饰画动态九图
 
-两个 Codex Skill 共用同一套场景选尺寸规则。需要有此私有仓库的读取权限才能下载。
+两个 Codex Skill 共用同一套场景选尺寸规则。无需登录 GitHub，点击下表中的链接即可下载安装包。
 
 | 版本 | 安装包 | 说明和代码 |
 | --- | --- | --- |
-| 布纹画布 | [下载 ZIP](https://github.com/f1638/wall-art-skills/raw/refs/heads/main/packages/wall-art-adaptive-scenes.zip) | [wall-art-adaptive-scenes](skills/wall-art-adaptive-scenes/) |
-| 无布纹哑面 | [下载 ZIP](https://github.com/f1638/wall-art-skills/raw/refs/heads/main/packages/wall-art-adaptive-scenes-smooth.zip) | [wall-art-adaptive-scenes-smooth](skills/wall-art-adaptive-scenes-smooth/) |
+| 布纹画布 | [下载 ZIP](https://raw.githubusercontent.com/f1638/wall-art-skills/main/packages/wall-art-adaptive-scenes.zip) | [wall-art-adaptive-scenes](skills/wall-art-adaptive-scenes/) |
+| 无布纹哑面 | [下载 ZIP](https://raw.githubusercontent.com/f1638/wall-art-skills/main/packages/wall-art-adaptive-scenes-smooth.zip) | [wall-art-adaptive-scenes-smooth](skills/wall-art-adaptive-scenes-smooth/) |
 
 ## 安装
 
-在已登录 GitHub 的浏览器中打开 [安装包目录](packages/)，选择需要的 ZIP 并下载。也可以两个都装。
+按需要下载布纹版或无布纹版，也可以两个都装。
 
 把下载的 ZIP 拖进 Codex，再发送下面这句话。
 
