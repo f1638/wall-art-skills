@@ -1,0 +1,6 @@
+interface:
+  display_name: "原图定制场景出图 · 无布纹版"
+  short_description: "光滑哑面装饰画九图，保留原画、立体包边和光影，含三档实景尺寸对比"
+  default_prompt: "用 $wall-art-adaptive-scenes-smooth 按完整 2:1 原图制作无布纹九图，保留 3 cm 包边、自然光影和暖白三档尺寸对比。"
+policy:
+  allow_implicit_invocation: true

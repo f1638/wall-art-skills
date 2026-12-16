@@ -1,0 +1,6 @@
+interface:
+  display_name: "原图定制场景出图"
+  short_description: "定制布纹装饰画九图，含七个不同场景和同一沙发上方的三档实景尺寸对比"
+  default_prompt: "用 $wall-art-adaptive-scenes 按完整 2:1 原图制作九张 JPG，保留布纹、3 cm 包边和真实光影，第 09 张用同一沙发对比三档尺寸，大号按 60×30 合成、标为 58×28。"
+policy:
+  allow_implicit_invocation: true

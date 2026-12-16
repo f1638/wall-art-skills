@@ -1,0 +1,365 @@
+{
+  "scene": {
+    "id": "01_white",
+    "name": "White background - approved oblique view",
+    "background": "backgrounds/01_white.png",
+    "depth_cm": 3,
+    "depth_is_assumed": true,
+    "scale_reference": "Approved oblique reference presentation. Native artwork ratios remain exact; visible outlines retain reference foreshortening and 11.2 percent convergence. All sizes share one scale and view. Wrap is parameterized from 3 cm, not a calibrated camera measurement.",
+    "placements": [
+      {
+        "size": "58x28in",
+        "width_in": 58,
+        "height_in": 28,
+        "width_cm": 147.32,
+        "height_cm": 71.12,
+        "ratio": 2.0714285714285716,
+        "front_quad": [
+          [
+            165.8692185007974,
+            470.4944178628389
+          ],
+          [
+            1940.988835725678,
+            574.1626794258373
+          ],
+          [
+            1940.988835725678,
+            1427.4322169059012
+          ],
+          [
+            165.8692185007974,
+            1539.0749601275918
+          ]
+        ],
+        "side_quad": [
+          [
+            124.40191387559803,
+            495.21531100478467
+          ],
+          [
+            165.8692185007974,
+            470.4944178628389
+          ],
+          [
+            165.8692185007974,
+            1539.0749601275918
+          ],
+          [
+            124.40191387559803,
+            1514.354066985646
+          ]
+        ],
+        "bottom_quad": [
+          [
+            165.8692185007974,
+            1539.0749601275918
+          ],
+          [
+            1940.988835725678,
+            1427.4322169059012
+          ],
+          [
+            1899.5215311004786,
+            1402.7113237639555
+          ],
+          [
+            124.40191387559803,
+            1514.354066985646
+          ]
+        ],
+        "homography_uv_to_image": [
+          2264.901846800519,
+          0,
+          165.8692185007974,
+          248.55043300690122,
+          1068.580542264753,
+          470.4944178628389,
+          0.25233644859813076,
+          0,
+          1
+        ],
+        "camera": {
+          "id": "01_white",
+          "name": "White background - approved oblique view",
+          "src": null,
+          "cx": 1053.4290271132377,
+          "cy": 1002.7910685805423,
+          "horizon": 1000,
+          "ppi": 34.318751424014586,
+          "yaw": 0,
+          "distance": 300,
+          "projection": "approved-oblique-reference",
+          "convergence": 0.11203319502074689,
+          "faceWidthFactor": 0.8918014022034626,
+          "centerRiseFactor": 0.0022461814914645105,
+          "wrapWidthFactor": 1.0230262793914247,
+          "wrapRiseFactor": 0.6098810511756569,
+          "light": 1,
+          "whiteWrapStyle": true,
+          "scale": "Approved oblique reference presentation. Native artwork ratios remain exact; visible outlines retain reference foreshortening and 11.2 percent convergence. All sizes share one scale and view. Wrap is parameterized from 3 cm, not a calibrated camera measurement.",
+          "projection_mode": "approved-oblique-reference",
+          "physical_depth_cm": 3
+        },
+        "composite": "PNG/58x28in/01_white.png",
+        "layers": "PNG_LAYERS/58x28in/01_white",
+        "surface_finish": "smooth-matte"
+      },
+      {
+        "size": "46x23in",
+        "width_in": 46,
+        "height_in": 23,
+        "width_cm": 116.84,
+        "height_cm": 58.42,
+        "ratio": 2,
+        "front_quad": [
+          [
+            349.50228235164707,
+            565.4909216615205
+          ],
+          [
+            1757.3557718748284,
+            650.7599327472286
+          ],
+          [
+            1757.3557718748284,
+            1351.6599099629952
+          ],
+          [
+            349.50228235164707,
+            1443.2535099504248
+          ]
+        ],
+        "side_quad": [
+          [
+            308.0349777264477,
+            590.2118148034663
+          ],
+          [
+            349.50228235164707,
+            565.4909216615205
+          ],
+          [
+            349.50228235164707,
+            1443.2535099504248
+          ],
+          [
+            308.0349777264477,
+            1418.5326168084791
+          ]
+        ],
+        "bottom_quad": [
+          [
+            349.50228235164707,
+            1443.2535099504248
+          ],
+          [
+            1757.3557718748284,
+            1351.6599099629952
+          ],
+          [
+            1715.888467249629,
+            1326.9390168210496
+          ],
+          [
+            308.0349777264477,
+            1418.5326168084791
+          ]
+        ],
+        "homography_uv_to_image": [
+          1851.2984039215034,
+          2.8222971745805284E-14,
+          349.50228235164707,
+          249.47946140510263,
+          877.7625882889045,
+          565.4909216615205,
+          0.25233644859813137,
+          8.075189539795084E-17,
+          1
+        ],
+        "camera": {
+          "id": "01_white",
+          "name": "White background - approved oblique view",
+          "src": null,
+          "cx": 1053.4290271132377,
+          "cy": 1002.7910685805423,
+          "horizon": 1000,
+          "ppi": 34.318751424014586,
+          "yaw": 0,
+          "distance": 300,
+          "projection": "approved-oblique-reference",
+          "convergence": 0.11203319502074689,
+          "faceWidthFactor": 0.8918014022034626,
+          "centerRiseFactor": 0.0022461814914645105,
+          "wrapWidthFactor": 1.0230262793914247,
+          "wrapRiseFactor": 0.6098810511756569,
+          "light": 1,
+          "whiteWrapStyle": true,
+          "scale": "Approved oblique reference presentation. Native artwork ratios remain exact; visible outlines retain reference foreshortening and 11.2 percent convergence. All sizes share one scale and view. Wrap is parameterized from 3 cm, not a calibrated camera measurement.",
+          "projection_mode": "approved-oblique-reference",
+          "physical_depth_cm": 3
+        },
+        "composite": "PNG/46x23in/01_white.png",
+        "layers": "PNG_LAYERS/46x23in/01_white",
+        "surface_finish": "smooth-matte"
+      },
+      {
+        "size": "40x20in",
+        "width_in": 40,
+        "height_in": 20,
+        "width_cm": 101.6,
+        "height_cm": 50.8,
+        "ratio": 2,
+        "front_quad": [
+          [
+            441.31881427707197,
+            622.5300712596538
+          ],
+          [
+            1665.5392399494035,
+            696.677037421139
+          ],
+          [
+            1665.5392399494035,
+            1306.1552784783275
+          ],
+          [
+            441.31881427707197,
+            1385.8018871630488
+          ]
+        ],
+        "side_quad": [
+          [
+            399.8515096518726,
+            647.2509644015996
+          ],
+          [
+            441.31881427707197,
+            622.5300712596538
+          ],
+          [
+            441.31881427707197,
+            1385.8018871630488
+          ],
+          [
+            399.8515096518726,
+            1361.0809940211032
+          ]
+        ],
+        "bottom_quad": [
+          [
+            441.31881427707197,
+            1385.8018871630488
+          ],
+          [
+            1665.5392399494035,
+            1306.1552784783275
+          ],
+          [
+            1624.071935324204,
+            1281.4343853363819
+          ],
+          [
+            399.8515096518726,
+            1361.0809940211032
+          ]
+        ],
+        "homography_uv_to_image": [
+          1644.496682481994,
+          4.098293033679728E-14,
+          441.31881427707197,
+          249.94397560420234,
+          763.2718159033951,
+          622.5300712596538,
+          0.2523364485981307,
+          9.286467970764347E-17,
+          1
+        ],
+        "camera": {
+          "id": "01_white",
+          "name": "White background - approved oblique view",
+          "src": null,
+          "cx": 1053.4290271132377,
+          "cy": 1002.7910685805423,
+          "horizon": 1000,
+          "ppi": 34.318751424014586,
+          "yaw": 0,
+          "distance": 300,
+          "projection": "approved-oblique-reference",
+          "convergence": 0.11203319502074689,
+          "faceWidthFactor": 0.8918014022034626,
+          "centerRiseFactor": 0.0022461814914645105,
+          "wrapWidthFactor": 1.0230262793914247,
+          "wrapRiseFactor": 0.6098810511756569,
+          "light": 1,
+          "whiteWrapStyle": true,
+          "scale": "Approved oblique reference presentation. Native artwork ratios remain exact; visible outlines retain reference foreshortening and 11.2 percent convergence. All sizes share one scale and view. Wrap is parameterized from 3 cm, not a calibrated camera measurement.",
+          "projection_mode": "approved-oblique-reference",
+          "physical_depth_cm": 3
+        },
+        "composite": "PNG/40x20in/01_white.png",
+        "layers": "PNG_LAYERS/40x20in/01_white",
+        "surface_finish": "smooth-matte"
+      }
+    ],
+    "psdCheck": {
+      "file": "PSD/01_white.psd",
+      "groups": [
+        {
+          "name": "00_BACKGROUND",
+          "hidden": false,
+          "layers": 1
+        },
+        {
+          "name": "SIZE_40x20in - 101.6 x 50.8 cm",
+          "hidden": true,
+          "layers": 8
+        },
+        {
+          "name": "SIZE_46x23in - 116.84 x 58.42 cm",
+          "hidden": true,
+          "layers": 8
+        },
+        {
+          "name": "SIZE_58x28in - 147.32 x 71.12 cm",
+          "hidden": false,
+          "layers": 8
+        }
+      ],
+      "linkedFiles": 3
+    }
+  },
+  "sha256": "a9993a90ca0491e2e9aaa3a8afd4b8a5e90031ad9debda38fa3ddbdf2341f8ea",
+  "source_family": "A approved canvas white only",
+  "revision": "3.1-furniture-aligned-A_original_canvas+abc-n01-previous-room-chart-v1+abc-directional-shadows-v1",
+  "sizes": [
+    {
+      "key": "58x28in",
+      "width": 58,
+      "height": 28,
+      "cm": [
+        147.32,
+        71.12
+      ]
+    },
+    {
+      "key": "46x23in",
+      "width": 46,
+      "height": 23,
+      "cm": [
+        116.84,
+        58.42
+      ]
+    },
+    {
+      "key": "40x20in",
+      "width": 40,
+      "height": 20,
+      "cm": [
+        101.6,
+        50.8
+      ]
+    }
+  ],
+  "depth_cm": 3
+}

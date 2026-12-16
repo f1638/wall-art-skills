@@ -1,0 +1,8 @@
+.v8-cache/
+.env
+.env.*
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
